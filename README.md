@@ -1,52 +1,76 @@
+<div align="center">
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:003B73,50:007F8B,100:00C853&height=230&section=header&text=Shubham%20Kishor&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Cybersecurity%20%7C%20Developer&descAlignY=70"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071523,100:168aad&height=220&section=header&text=Shubham%20Kishor&fontSize=48&fontColor=ffffff" alt="Shubham Kishor" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Cybersecurity+Enthusiast;Python+and+C%2B%2B+Developer;Learn.+Build.+Secure.+Repeat."/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=440&lines=Computer+Science+Student;Python+Developer;AI+and+Cybersecurity+Enthusiast" alt="Typing introduction" />
 
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=Shubham3438&label=Profile%20Views&color=007F8B&style=for-the-badge"/>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham3438/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Shubham3438)
 
-## 👋 Welcome to my digital workspace
+</div>
 
-> [!CAUTION]
-> 🔐 You have entered a cybersecurity enthusiast's workspace.
+## About me
 
-> [!NOTE]
-> 🎓 B.Tech Computer Science Engineering student.
+- B.Tech Computer Science and Engineering student at Lovely Professional University.
+- Interested in AI, machine learning, cybersecurity and backend development.
+- Building practical applications with Python, APIs and explainable AI.
+- Solved 90+ problems on LeetCode.
 
-> [!IMPORTANT]
-> 💻 Exploring cybersecurity, programming and digital forensics.
+## Tech arsenal
 
-> [!WARNING]
-> 🚀 Always learning, building and improving.
+**Languages**
 
-> [!TIP]
-> 🤝 Open to collaborations and learning opportunities.
+![Languages](https://skillicons.dev/icons?i=python,cpp,java)
 
----
+**Backend and databases**
 
-<h2 align="center">⚡ TECH STACK ⚡</h2>
+![Backend](https://skillicons.dev/icons?i=fastapi,mysql,sqlite,redis)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,linux,kali,git,github,vscode,mysql&perline=9"/>
-</p>
+**Developer tools**
 
----
+![Tools](https://skillicons.dev/icons?i=git,github,linux,docker,vscode)
 
-<h2 align="center">📂 FEATURED PROJECTS</h2>
+## Featured projects
 
-| Project | Description |
-|---|---|
-| [Library Management System](https://github.com/Shubham3438/Library-Management-System) | C++ and OOP-based management system |
-| [Password Generator](https://github.com/Shubham3438/Password-Generator-Python-) | Secure random password generator |
-| [QR Code Generator](https://github.com/Shubham3438/QR-Code-Generator-Python) | Python-based QR code generator |
-| [Portfolio](https://github.com/Shubham3438/Portfolio) | Personal developer portfolio |
+| Project | Description | Stack |
+| --- | --- | --- |
+| AI-Powered Phishing Website Detector | Real-time URL risk scoring, browser alerts and explainable predictions | Python, FastAPI, ML, SHAP, Redis, Docker |
+| Universal QR Code Generator | QR codes for links, files, Wi-Fi and more, with multilingual support | Python, Pillow, Cloudinary |
+| Library Management System | Console-based book and student management with issue and return operations | C++, OOP, file handling |
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:003B73,50:007F8B,100:00C853&height=120&section=footer"/>
-</p>
+[Explore my repositories](https://github.com/Shubham3438?tab=repositories)
+
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Shubham3438&show_icons=true&theme=transparent" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubham3438&layout=compact&theme=transparent" alt="Top languages" />
+<img src="https://streak-stats.demolab.com?user=Shubham3438&theme=transparent" alt="Contribution streak" />
+
+</div>
+
+## Contribution snake
+
+<!-- Enable the snake workflow before uncommenting this block.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shubham3438/Shubham3438/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Shubham3438/Shubham3438/output/github-contribution-grid-snake.svg" />
+</picture>
+-->
+
+<details>
+<summary>Certifications and activities</summary>
+
+- Privacy and Security in Online Social Media — NPTEL
+- ChatGPT-4 Prompt Engineering — Infosys
+- Generative AI and no-code tools — Infosys
+- Digital Disruption and Transformation Strategy — Simplilearn
+- DU Hack 3.0 participant
+- HackWithVertos 2024 photography contributor
+
+</details>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071523,100:168aad&height=100&section=footer" alt="Footer" />
+</div>
