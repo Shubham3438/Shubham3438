@@ -1,34 +1,55 @@
 
-name: Generate 3D Contribution Calendar
+name: Generate Contribution Animations
 
 on:
   schedule:
-    - cron: "0 18 * * *"
+    - cron: "0 */12 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-animations
+  cancel-in-progress: false
+
 jobs:
-  build:
+  generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - name: Generate Pac-Man animation
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
 
-      - name: Generate 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+      - name: Prepare Pac-Man files
+        run: |
+          mkdir -p publish
+          cp dist/pacman-contribution-graph.svg publish/
+          cp dist/pacman-contribution-graph-dark.svg publish/
+
+      - name: Generate snake animation
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            publish/github-contribution-grid-snake.svg
+            publish/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#00D9FF
+
+      - name: Verify generated files
+        run: |
+          test -s publish/github-contribution-grid-snake.svg
+          test -s publish/github-contribution-grid-snake-dark.svg
+          test -s publish/pacman-contribution-graph.svg
+          test -s publish/pacman-contribution-graph-dark.svg
+
+      - name: Publish all animations
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: publish
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: Shubham3438
-
-      - name: Commit generated files
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib/
-          if ! git diff --cached --quiet; then
-            git commit -m "Update 3D contribution calendar"
-            git push
-          fi
