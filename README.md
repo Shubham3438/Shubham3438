@@ -1,4 +1,3 @@
-
 <!-- ================= ANIMATED HEADER ================= -->
 
 <div align="center">
@@ -61,7 +60,24 @@ developer = {
 
 </div>
 
-### 🛡️ [Phishing Shield — AI-Powered Phishing Detection](https://github.com/Shubham3438/AI-Phishing-Detection-System)
+### 🌐 [CyberTrail Portfolio — Interactive Cybersecurity Portfolio](https://github.com/Shubham3438/CyberTrail-Portfolio)
+
+An interactive cybersecurity-themed developer portfolio designed to showcase my technical skills, projects, achievements and journey in software development and cybersecurity.
+
+- Interactive cybersecurity-inspired interface.
+- Showcase of technical skills and development projects.
+- Highlights my interests in AI, Machine Learning and Cybersecurity.
+- Live deployment using Vercel.
+
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-003B73?style=flat-square&logo=hackthebox&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+[🌐 Live Portfolio →](https://cyber-trail-portfolio.vercel.app/) | [View source code →](https://github.com/Shubham3438/CyberTrail-Portfolio)
+
+---
+
+### 🛡️ [AI-Powered Phishing Website Detection System](https://github.com/Shubham3438/AI-Phishing-Detection-System)
 
 An intelligent cybersecurity platform for identifying suspicious websites using machine learning and explainable AI.
 
@@ -110,7 +126,6 @@ A C++ console application for managing books, student records and library operat
 | :--- | :--- |
 | [Personal Portfolio](https://github.com/Shubham3438/Portfolio) | Personal developer portfolio |
 | [Password Generator](https://github.com/Shubham3438/Password-Generator-Python-) | Python-based random password generator |
-| [Warmup Portfolio](https://github.com/Shubham3438/Warmup-Portfolio) | Web development practice project |
 
 <div align="center">
 
