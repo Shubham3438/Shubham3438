@@ -60,6 +60,26 @@ developer = {
 
 </div>
 
+### 🎯 [Flow — Real-Time Object Detection and Distributed Video Analytics](https://github.com/Shubham3438/Real-Time-Object-Detection-and-Distributed-Video-Analytics-System)
+
+Flow turns a phone into a wireless camera and runs YOLO11n on a laptop CPU to detect objects in real time.
+
+- One-time QR pairing for mobile scanning.
+- Object tracking and CSV export for desktop videos.
+- Fine-tuned YOLO11n with OpenCV preprocessing and ONNX Runtime inference.
+- Apache Kafka and NestJS services for live detection counts on a React dashboard.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+[View source code →](https://github.com/Shubham3438/Real-Time-Object-Detection-and-Distributed-Video-Analytics-System)
+
+---
+
 ### 🌐 [CyberTrail Portfolio — Interactive Cybersecurity Portfolio](https://github.com/Shubham3438/CyberTrail-Portfolio)
 
 An interactive cybersecurity-themed developer portfolio designed to showcase my technical skills, projects, achievements and journey in software development and cybersecurity.
